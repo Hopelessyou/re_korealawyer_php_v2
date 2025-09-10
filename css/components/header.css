@@ -1,0 +1,197 @@
+/* Header Component Styles */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--bg-2, #ffffff);
+}
+
+.header-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: grid;
+    grid-template-columns: 150px 1fr auto;
+    align-items: center;
+    gap: 16px;
+}
+
+.brand {
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    line-height: 1.1;
+}
+
+.brand small {
+    display: block;
+    font-size: 12px;
+    color: var(--muted-2, #9ca3af);
+    letter-spacing: 0.02em;
+}
+
+.brand a {
+    display: block;
+    font-weight: 800;
+    font-size: 22px;
+    color: #000;
+    text-decoration: none;
+}
+
+/* 내비게이션 */
+nav[aria-label="주요"] {
+    /* 데스크톱: 가운데 정렬 */
+    justify-self: center;
+    display: flex;
+    justify-content: center;
+}
+
+.menu {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;  /* 모바일에서 가로 스크롤 가능 */
+    overflow: auto;
+    scrollbar-width: none;
+    height: 40px;
+}
+
+.menu::-webkit-scrollbar {
+    display: none;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--muted, #6b7280);
+    font-weight: 600;
+    padding: 8px 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.15s ease, border-color 0.15s ease;
+    height: 40px;
+    line-height: 1;
+}
+
+.menu a:hover {
+    color: var(--hover, #0f172a);
+}
+
+.menu a[aria-current="page"] {
+    color: var(--text, #0f172a);
+    border-bottom-color: var(--primary, #11b39a);
+}
+
+/* 유틸 */
+.utils {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: nowrap;
+}
+
+.util-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    padding: 8px 10px;
+    border-radius: 10px;
+    color: var(--text, #0f172a);
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.util-btn:hover {
+    background: #f3f4f6; /* gray-100 */
+}
+
+.util-btn svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* 콜 CTA */
+.cta-call {
+    background: var(--primary, #11b39a);
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 999px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.cta-call:hover {
+    background: var(--primary-600, #0e947f);
+}
+
+.cta-call svg {
+    width: 18px;
+    height: 18px;
+    fill: #fff;
+}
+
+/* 포커스 접근성 */
+a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--focus, #22d3ee);
+    outline-offset: 2px;
+}
+
+/* 반응형 */
+@media (max-width: 1024px) {
+    .header-container {
+        grid-template-columns: 1fr auto;
+    }
+    
+    nav[aria-label="주요"] {
+        grid-column: 1 / -1;
+        order: 3;
+        justify-self: stretch;
+    }
+    
+    .menu {
+        gap: 22px;
+        padding-bottom: 2px;
+    }
+    
+    .utils {
+        gap: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand small {
+        display: none;
+    }
+    
+    .brand a {
+        font-size: 20px;
+    }
+    
+    .util-label {
+        display: none; /* 작은 화면에선 텍스트 숨기고 아이콘만 */
+    }
+    
+    .utils {
+        gap: 6px;
+    }
+    
+    .cta-call {
+        padding: 8px 12px;
+        font-size: 14px;
+        white-space: nowrap;
+    }
+}

@@ -1,0 +1,36 @@
+# Apache 설정 파일
+RewriteEngine On
+
+# 기본 인덱스 파일 설정
+DirectoryIndex index.php index.html
+
+# 정적 파일은 직접 서빙
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^(.*)$ - [L]
+
+# CSS, JS, 이미지 파일은 직접 서빙
+RewriteCond %{REQUEST_URI} \.(css|js|png|jpg|jpeg|gif|svg|ico)$ [NC]
+RewriteRule ^(.*)$ - [L]
+
+# 메뉴 페이지 라우팅
+RewriteRule ^qna/?$ qna.php [L]
+RewriteRule ^lawyers/?$ lawyers.php [L]
+RewriteRule ^lawfirms/?$ lawfirms.php [L]
+RewriteRule ^retain/?$ retain.php [L]
+RewriteRule ^forms/?$ forms.php [L]
+RewriteRule ^cases/?$ cases.php [L]
+RewriteRule ^wiki/?$ wiki.php [L]
+RewriteRule ^community/?$ community.php [L]
+
+# 기타 URL 리라이팅 규칙
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
+
+# 파일 업로드 제한
+php_value upload_max_filesize 10M
+php_value post_max_size 10M
+
+# 에러 페이지 설정
+ErrorDocument 404 /404.php
+ErrorDocument 500 /500.php

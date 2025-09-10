@@ -1,0 +1,88 @@
+/* 법률상담 페이지 스타일 */
+
+:root {
+  --bg: #f3f4f6;
+  --bg-2: #ffffff;
+  --text: #0f172a;
+  --muted: #6b7280;
+  --primary: #11b39a;
+  --primary-600: #0e947f;
+  --line: #e5e7eb;
+  --shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background: var(--bg-2);
+  min-height: 80vh;
+}
+
+h1 {
+  color: var(--text);
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+h2 {
+  color: var(--text);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 2rem 0 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--primary);
+}
+
+.page-content {
+  margin-top: 2rem;
+}
+
+.page-content p {
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* 상담 신청 버튼 */
+.consultation-btn {
+  background: var(--primary);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  margin: 1rem 0;
+  transition: background-color 0.3s ease;
+}
+
+.consultation-btn:hover {
+  background: var(--primary-600);
+}
+
+/* 카드 스타일 */
+.feature-card {
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  box-shadow: var(--shadow);
+}
+
+.feature-card h3 {
+  color: var(--text);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.feature-card p {
+  color: var(--muted);
+  margin: 0;
+}

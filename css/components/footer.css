@@ -1,0 +1,312 @@
+/* Footer Component Styles */
+.site-footer {
+    background: #f8f9fa;
+    border-top: 1px solid #e5e7eb;
+    margin-top: 50px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.foot-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    margin: 0 0 20px 0;
+    padding: 0;
+}
+
+.foot-links a {
+    color: #6b7280;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.foot-links a:hover {
+    color: #0066cc;
+}
+
+.contact p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+.notice h3 {
+    font-size: 16px;
+    color: #374151;
+    margin-bottom: 15px;
+}
+
+.notice-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.notice-list li {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.notice-list a {
+    color: #374151;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.notice-list a:hover {
+    color: #0066cc;
+}
+
+.notice-list .date {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.disclaimer {
+    background: #f3f4f6;
+    padding: 20px;
+    border-radius: 6px;
+    margin: 30px 0;
+}
+
+.disclaimer p {
+    font-size: 12px;
+    color: #6b7280;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+.brand-footer small {
+    display: block;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 2px;
+}
+
+.brand-footer strong {
+    font-size: 16px;
+    color: #0066cc;
+}
+
+.social {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.social a {
+    color: #6b7280;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.social a:hover {
+    color: #0066cc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .foot-links {
+        gap: 15px;
+    }
+}
+  --content-max: 1150px; /* 검색영역/퀵액션 동일 가로 폭 */
+  --brand:#11b39a;      /* 브랜드 그린 */
+  --brand-700:#0e947f;  /* 진한 그린 */
+  
+  /* 기존 변수 (호환성 유지) */
+  --muted-2:#9ca3af;          /* gray-400 */
+  /* Font sizes (easy scale) */
+  --fs-link:18px;             /* 상단 링크 */
+  --fs-contact:15px;          /* 주소/연락처 */
+  --fs-notice-h:22px;         /* 공지사항 H */
+  --fs-notice-item:16px;      /* 공지 제목 */
+  --fs-notice-date:13px;      /* 공지 날짜 */
+  --fs-disclaimer:14px;       /* 고지문 */
+  --fs-brand-strong:36px;     /* 하단 브랜드 */
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family: "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","Segoe UI",Roboto,Arial,sans-serif;
+  color:var(--text); background:var(--bg);
+  font-size:16px; /* 기본 */
+}
+/* =====================
+   Footer styles (LawTalk 스타일)
+   ===================== */
+.site-footer{ 
+  background:var(--bg-2); 
+  color:var(--muted); 
+  font-family:Pretendard,sans-serif; 
+  padding:28px 0; 
+}
+
+.footer-container{ 
+  max-width:1280px; 
+  margin:0 auto; 
+  padding:26px 20px; 
+  width:100%; 
+}
+
+/* 메인 푸터 콘텐츠: 2열 레이아웃 (링크 + 연락처 / 공지사항) */
+.footer-grid{ 
+  display:grid; 
+  gap:50px; 
+  grid-template-columns: 600px 1fr; 
+  margin-bottom:40px; 
+  min-height:100px; 
+}
+@media (max-width: 1200px){ 
+  .footer-grid{ 
+    grid-template-columns: 350px 1fr; 
+    gap: 30px;
+  }
+  .left-col {
+    width: 350px;
+  }
+}
+
+@media (max-width: 900px){ 
+  .footer-grid{ 
+    grid-template-columns: 1fr; 
+    gap: 30px;
+  }
+  .left-col {
+    width: 100%;
+    padding-right: 0;
+  }
+}
+
+/* 좌측 컬럼: 링크 + 연락처 */
+.left-col{ 
+  display:block; 
+  padding-right:30px; 
+  width: 600px;
+  flex-shrink: 0;
+}
+.foot-links{ 
+  list-style:none; 
+  margin:0 0 30px; 
+  padding:0; 
+  display:flex; 
+  flex-wrap:wrap; 
+  gap:16px 20px; 
+}
+.foot-links a{ 
+  text-decoration:none; 
+  color:#374151; 
+  font-weight:800; 
+  font-size:var(--fs-link); 
+  letter-spacing:.005em; 
+}
+.foot-links a:hover{ text-decoration:underline; }
+.contact p{ margin:.5rem 0; line-height:1.8; font-size:var(--fs-contact); }
+.contact small{ color:var(--muted-2); font-size:13px; }
+
+/* 우측 컬럼: 공지사항 */
+.notice h3{ margin:0 0 15px; color:#0f172a; font-size:var(--fs-notice-h); font-weight:900; }
+.notice-list{ list-style:none; margin:0; padding:0; }
+.notice-list li{ display:grid; grid-template-columns: 1fr 100px; align-items:baseline; gap:15px; padding:15px 0; border-bottom:1px dashed #e5e7eb; }
+.notice-list a{ color:#374151; text-decoration:none; font-weight:700; font-size:var(--fs-notice-item); line-height:1.3; white-space:nowrap; }
+.notice-list a:hover{ text-decoration:underline; }
+.notice-list .date{ color:#6b7280; font-size:var(--fs-notice-date); text-align:right; }
+
+/* 고지문 */
+.disclaimer{ 
+  margin:24px 0 8px; 
+  padding-top:16px; 
+  border-top:1px solid var(--line); 
+  font-size:var(--fs-disclaimer); 
+  line-height:1.9; 
+  color:#6b7280; 
+  grid-column: 1 / -1; /* 전체 너비 사용 */
+}
+
+/* 하단 브랜드/소셜 */
+.footer-bottom{ 
+  margin-bottom:18px; 
+  padding-bottom:20px;
+  border-bottom:1px solid var(--line);
+  display:flex; 
+  align-items:center; 
+  justify-content:space-between; 
+  gap:14px; 
+  flex-wrap:wrap; 
+  grid-column: 1 / -1; /* 전체 너비 사용 */
+}
+
+.brand-footer small{ 
+  display:block; 
+  color:#9ca3af; 
+  letter-spacing:.02em; 
+  font-weight:700; 
+  font-size:13px; 
+}
+
+.brand-footer strong{ 
+  display:block; 
+  font-weight:900; 
+  font-size:36px; 
+  color:#0f172a; 
+  line-height:1.08; 
+}
+
+.social{ 
+  list-style:none; 
+  margin:0; 
+  padding:0; 
+  display:flex; 
+  gap:14px; 
+}
+
+.social a{ 
+  width:40px; 
+  height:40px; 
+  border-radius:50%; 
+  display:inline-flex; 
+  align-items:center; 
+  justify-content:center; 
+  background:#eef2f7; 
+  color:#475569; 
+  text-decoration:none; 
+  font-weight:800; 
+  border:1px solid #e5e7eb; 
+  font-size:13px; 
+}
+
+.social a:hover{ 
+  background:#e2e8f0; 
+  color:#0f172a; 
+}

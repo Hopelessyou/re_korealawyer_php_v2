@@ -1,0 +1,225 @@
+/* 커뮤니티 페이지 스타일 */
+
+:root {
+  --bg: #f3f4f6;
+  --bg-2: #ffffff;
+  --text: #0f172a;
+  --muted: #6b7280;
+  --primary: #11b39a;
+  --primary-600: #0e947f;
+  --line: #e5e7eb;
+  --shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background: var(--bg-2);
+  min-height: 80vh;
+}
+
+h1 {
+  color: var(--text);
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+h2 {
+  color: var(--text);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 2rem 0 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--primary);
+}
+
+.page-content {
+  margin-top: 2rem;
+}
+
+.page-content p {
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* 게시판 탭 */
+.board-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin: 2rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.tab-btn {
+  background: transparent;
+  color: var(--muted);
+  padding: 12px 20px;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.tab-btn:hover,
+.tab-btn.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+/* 게시판 리스트 */
+.board-list {
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.board-header {
+  background: var(--bg);
+  padding: 1rem;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 60px 1fr 120px 100px;
+  gap: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.board-item {
+  padding: 1rem;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 60px 1fr 120px 100px;
+  gap: 1rem;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.board-item:hover {
+  background: var(--bg);
+}
+
+.board-item:last-child {
+  border-bottom: none;
+}
+
+.board-number {
+  color: var(--muted);
+  text-align: center;
+}
+
+.board-title {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.board-title:hover {
+  color: var(--primary);
+}
+
+.board-author {
+  color: var(--muted);
+  text-align: center;
+}
+
+.board-date {
+  color: var(--muted);
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* 글쓰기 버튼 */
+.write-btn {
+  background: var(--primary);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  margin: 1rem 0;
+  transition: background-color 0.3s ease;
+}
+
+.write-btn:hover {
+  background: var(--primary-600);
+}
+
+/* 페이지네이션 */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 2rem 0;
+}
+
+.pagination a,
+.pagination span {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--text);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.pagination a:hover {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.pagination .current {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+/* 검색 박스 */
+.search-box {
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 2rem 0;
+  box-shadow: var(--shadow);
+}
+
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg-2);
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.search-btn {
+  background: var(--primary);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+  background: var(--primary-600);
+}
